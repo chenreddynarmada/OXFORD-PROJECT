@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e8f0f7;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #dce8f0;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #d6e4ed; border-radius: 10px; }
+::-webkit-scrollbar-thumb { background: #a0b4d6; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #6b8fd4; }
+::-webkit-scrollbar-corner { background: #d6e4ed; }
+.main-content { scrollbar-width: thin; scrollbar-color: #a0b4d6 #d6e4ed; }
+
+@media (max-width: 768px) {
+  .app-layout { height: 100dvh; }
+  .main-content {
+    overflow-y: auto;
+    overflow-x: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-layout { height: 100dvh; }
+}
+
+@media (max-width: 360px) {
+  .app-layout { height: 100dvh; }
+}

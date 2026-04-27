@@ -1,0 +1,66 @@
+.dashboard {
+  padding: 16px 28px 28px;
+  flex: 1;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-body { padding: 0 18px 20px; }
+  .hero-banner h2 { font-size: 17px; }
+}
+
+@media (max-width: 900px) {
+  .hero-banner h2 { font-size: 15px; }
+  .progress-label, .progress-value { font-size: 12px; }
+}
+
+@media (max-width: 768px) {
+  .dashboard-body { padding: 0 14px 20px; }
+  .course-cards { flex-direction: column; }
+  .progress-grid { grid-template-columns: 1fr; }
+  .hero-banner { padding: 16px 12px; }
+  .hero-logos { flex-wrap: wrap; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .hero-banner h2 { font-size: 14px; }
+  .progress-label, .progress-value { font-size: 11px; }
+  .progress-card { padding: 11px 14px; }
+}
+
+@media (max-width: 360px) {
+  .dashboard-body { padding: 0 10px 16px; }
+  .hero-banner h2 { font-size: 13px; }
+}
+
+@media (max-width: 1024px) {
+  .dashboard-body { padding: 0 18px 20px; }
+  .hero-banner h2 { font-size: 17px; }
+}
+
+@media (max-width: 900px) {
+  .hero-banner h2 { font-size: 15px; }
+  .progress-label, .progress-value { font-size: 12px; }
+}
+
+@media (max-width: 768px) {
+  .dashboard-body { padding: 0 14px 20px; }
+  .course-cards { flex-direction: column; }
+  .progress-grid { grid-template-columns: 1fr; }
+  .hero-banner { padding: 16px 12px; }
+  .hero-logos { flex-wrap: wrap; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .hero-banner h2 { font-size: 14px; }
+  .progress-label, .progress-value { font-size: 11px; }
+  .progress-card { padding: 11px 14px; }
+}
+
+@media (max-width: 360px) {
+  .dashboard-body { padding: 0 10px 16px; }
+  .hero-banner h2 { font-size: 13px; }
+}
+
+.dashboard-body {
+  min-width: 600px;
+}
